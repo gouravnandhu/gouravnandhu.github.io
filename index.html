@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gourav K | Embedded Systems Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.7; }
+    header { padding: 70px 20px; text-align: center; background: linear-gradient(135deg, #2563eb, #1e40af); }
+    header h1 { font-size: 3rem; }
+    header p { font-size: 1.2rem; margin-top: 10px; max-width: 900px; margin-left: auto; margin-right: auto; }
+
+    nav { background: #020617; padding: 14px; position: sticky; top: 0; z-index: 10; text-align: center; }
+    nav a { color: #e5e7eb; margin: 0 18px; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #38bdf8; }
+
+    section { padding: 70px 10%; }
+    h2 { color: #38bdf8; margin-bottom: 25px; font-size: 2rem; }
+
+    .about p { max-width: 900px; }
+
+    .skills ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; list-style: none; }
+    .skills li { background: #020617; padding: 16px; border-radius: 10px; }
+
+    .projects .card { background: #020617; padding: 22px; border-radius: 12px; margin-bottom: 25px; }
+    .projects h3 { color: #93c5fd; margin-bottom: 8px; }
+
+    .edu li { margin-bottom: 10px; }
+
+    .contact a { color: #38bdf8; text-decoration: none; }
+
+    footer { text-align: center; padding: 25px; background: #020617; color: #94a3b8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Gourav.jpg" alt="Gourav K" style="width:160px;height:160px;border-radius:50%;border:4px solid #e5e7eb;margin-bottom:20px;object-fit:cover;" />
+    <h1>Gourav K</h1>
+    <p>
+      Entry-Level Embedded Systems Engineer specializing in Advanced C, Embedded C, Data Structures,
+      and Microcontroller-based real-time systems. Passionate about building reliable, efficient,
+      and scalable embedded solutions.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a final-year B.Tech student in Electronics and Communication Engineering with focused training
+      in Embedded Systems. I am currently undergoing an Advanced Embedded Systems program at Emertxe
+      Information Technologies, aligned with Skill India / NSDC standards. My core strengths include
+      low-level programming, data structures, automotive communication protocols, and real-time
+      embedded application development.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><strong>Programming:</strong> Advanced C, Embedded C, C++, Shell Scripting, Data Structures</li>
+      <li><strong>Embedded & Protocols:</strong> CAN, SPI, I2C, GPIO, Timers</li>
+      <li><strong>Tools:</strong> GCC, XC8, MPLAB, Makefiles, Vim</li>
+      <li><strong>Platforms:</strong> PIC Microcontrollers, STM32, Raspberry Pi</li>
+      <li><strong>Others:</strong> File Handling, Bitwise Operations, Command-Line Applications</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Training & Experience</h2>
+    <div class="projects card">
+      <h3>Advanced Embedded Systems – Emertxe Information Technologies</h3>
+      <p>
+        Currently undergoing a Government of India certified Embedded Software Engineer program aligned
+        with Electronics Sector Skill Council of India (ESSCI). Hands-on experience in embedded C,
+        microcontrollers, communication protocols, and system-level debugging.
+      </p>
+    </div>
+
+    <div class="projects card">
+      <h3>Embedded C & Microcontroller Internship – NIELIT, Calicut</h3>
+      <p>
+        Completed a 2-week internship focused on STM32 microcontrollers. Gained practical experience
+        in GPIO configuration, timers, peripheral interfacing, and debugging using registers and HAL.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>CAN Based Node Communication for Automotive</h3>
+      <p>Implemented CAN protocol based communication between PIC microcontroller nodes simulating automotive parameters like engine temperature and speed. Focused on arbitration, real-time data exchange, and peripheral integration.</p>
+    </div>
+
+    <div class="card">
+      <h3>Inverted Search Project</h3>
+      <p>Built an inverted index system using hash tables and linked lists to map words to files and occurrences. Strengthened understanding of file handling, hashing, and efficient data retrieval in C.</p>
+    </div>
+
+    <div class="card">
+      <h3>Arbitrary Precision Calculator</h3>
+      <p>Developed a big-number calculator using doubly linked lists to perform arithmetic operations beyond native data type limits, implementing custom algorithms for addition, subtraction, multiplication, and division.</p>
+    </div>
+
+    <div class="card">
+      <h3>Image Steganography using LSB</h3>
+      <p>Implemented secure data hiding by encoding secret text into BMP images using least significant bit manipulation, gaining strong expertise in bitwise operations and file structures.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lexical Analyzer</h3>
+      <p>Designed a basic lexical analyzer in C to tokenize source code into keywords, identifiers, operators, and literals, including syntax error detection without relying on external libraries.</p>
+    </div>
+
+    <div class="card">
+      <h3>MP3 Tag Reader & Editor</h3>
+      <p>Built a command-line MP3 metadata reader and editor by parsing ID3 tags, enabling safe modification of audio file information using binary file handling.</p>
+    </div>
+
+    <div class="card">
+      <h3>Address Book Application</h3>
+      <p>Developed a menu-driven C application to manage contacts using structures, modular programming, and file handling across multiple category files.</p>
+    </div>
+
+    <div class="card">
+      <h3>Prosthetic Arm with Adaptive Grasp Modes</h3>
+      <p>Designed a vision-based prosthetic arm using Raspberry Pi, computer vision, and force sensors to autonomously grasp objects with adaptive grip control.</p>
+    </div>
+
+    <div class="card">
+      <h3>Automated Driver Fatigue Detection & Emergency Braking</h3>
+      <p>Implemented a real-time driver fatigue detection system using computer vision and EAR algorithm, integrated with an emergency braking mechanism for enhanced road safety.</p>
+    </div>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech – Electronics & Communication Engineering</strong> | KTU | 2021–2025 | 74.3%</li>
+      <li>Class XII – DHSE | 2020 | 90.33%</li>
+      <li>Class X – KBPE | 2018 | 95%</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:gouravnandhu123@gmail.com">gouravnandhu123@gmail.com</a></p>
+    <p>Phone: +91 7594953508</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/gourav-k-42b27b229" target="_blank">linkedin.com/in/gourav-k-42b27b229</a></p>
+    <p>GitHub: <a href="https://github.com/gouravnandhu" target="_blank">github.com/gouravnandhu</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Gourav K | Embedded Systems Portfolio</p>
+  </footer>
+
+</body>
+</html>
