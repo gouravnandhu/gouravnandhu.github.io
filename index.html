@@ -5,32 +5,122 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gourav K | Embedded Systems Portfolio</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
-    body { background: #0f172a; color: #e5e7eb; line-height: 1.7; }
-    header { padding: 70px 20px; text-align: center; background: linear-gradient(135deg, #2563eb, #1e40af); }
-    header h1 { font-size: 3rem; }
-    header p { font-size: 1.2rem; margin-top: 10px; max-width: 900px; margin-left: auto; margin-right: auto; }
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
 
-    nav { background: #020617; padding: 14px; position: sticky; top: 0; z-index: 10; text-align: center; }
-    nav a { color: #e5e7eb; margin: 0 18px; text-decoration: none; font-weight: 600; }
-    nav a:hover { color: #38bdf8; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    section { padding: 70px 10%; }
-    h2 { color: #38bdf8; margin-bottom: 25px; font-size: 2rem; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top right, #0f766e, #020617 60%);
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
 
-    .about p { max-width: 900px; }
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #14b8a6, #0f766e);
+      color: #ecfeff;
+    }
 
-    .skills ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; list-style: none; }
-    .skills li { background: #020617; padding: 16px; border-radius: 10px; }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
 
-    .projects .card { background: #020617; padding: 22px; border-radius: 12px; margin-bottom: 25px; }
-    .projects h3 { color: #93c5fd; margin-bottom: 8px; }
+    header p {
+      font-size: 1.15rem;
+      max-width: 900px;
+      margin: 15px auto 0;
+      opacity: 0.95;
+    }
+
+    nav {
+      background: rgba(2, 6, 23, 0.85);
+      backdrop-filter: blur(10px);
+      padding: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      text-align: center;
+    }
+
+    nav a {
+      color: #99f6e4;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover { color: #5eead4; }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h2 {
+      color: #2dd4bf;
+      margin-bottom: 30px;
+      font-size: 2.1rem;
+      font-weight: 600;
+    }
+
+    .about p { max-width: 950px; }
+
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: linear-gradient(135deg, #020617, #022c22);
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid #134e4a;
+    }
+
+    .projects .card {
+      background: linear-gradient(145deg, #020617, #022c22);
+      padding: 26px;
+      border-radius: 16px;
+      margin-bottom: 28px;
+      border: 1px solid #134e4a;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .projects .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 30px rgba(20, 184, 166, 0.25);
+    }
+
+    .projects h3 {
+      color: #99f6e4;
+      margin-bottom: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.1rem;
+    }
 
     .edu li { margin-bottom: 10px; }
 
-    .contact a { color: #38bdf8; text-decoration: none; }
+    .contact a {
+      color: #5eead4;
+      text-decoration: none;
+      font-weight: 500;
+    }
 
-    footer { text-align: center; padding: 25px; background: #020617; color: #94a3b8; }
+    .contact a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
   </style>
 </head>
 <body>
@@ -52,17 +142,36 @@
     <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
+    <button id="themeToggle" style="margin-left:20px;padding:6px 12px;border-radius:20px;border:none;background:#14b8a6;color:#020617;font-weight:600;cursor:pointer;">🌙</button>
   </nav>
 
   <section id="about" class="about">
     <h2>About Me</h2>
     <p>
       I am a final-year B.Tech student in Electronics and Communication Engineering with focused training
-      in Embedded Systems. I am currently undergoing an Advanced Embedded Systems program at Emertxe
-      Information Technologies, aligned with Skill India / NSDC standards. My core strengths include
-      low-level programming, data structures, automotive communication protocols, and real-time
-      embedded application development.
+      in Embedded Systems. Currently undergoing an Advanced Embedded Systems program at Emertxe
+      Information Technologies, aligned with Skill India / NSDC standards.
     </p>
+    <div style="margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
+      <div class="card">
+        <h3>Why Hire Me?</h3>
+        <ul>
+          <li>Strong foundation in <strong>Advanced C & Embedded C</strong></li>
+          <li>Hands-on experience with <strong>real hardware & protocols</strong></li>
+          <li>Trained under <strong>industry-aligned curriculum (ESSCI)</strong></li>
+          <li>Comfortable with <strong>debugging at register & logic level</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What I Bring</h3>
+        <ul>
+          <li>Clean, modular, maintainable C code</li>
+          <li>Understanding of <strong>automotive & real-time systems</strong></li>
+          <li>Ability to learn datasheets & adapt quickly</li>
+          <li>Strong problem-solving mindset</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <section id="skills" class="skills">
@@ -97,6 +206,7 @@
   </section>
 
   <section id="projects" class="projects">
+    <h2>Projects (Problem → Solution → Impact)</h2> class="projects">
     <h2>Projects</h2>
 
     <div class="card">
@@ -166,5 +276,39 @@
     <p>© 2026 Gourav K | Embedded Systems Portfolio</p>
   </footer>
 
+<script>
+  // Dark / Light mode toggle
+  const btn = document.getElementById('themeToggle');
+  let dark = true;
+  btn.onclick = () => {
+    dark = !dark;
+    document.body.style.background = dark
+      ? 'radial-gradient(circle at top right, #0f766e, #020617 60%)'
+      : '#f8fafc';
+    document.body.style.color = dark ? '#e5e7eb' : '#020617';
+    btn.textContent = dark ? '🌙' : '☀️';
+  };
+
+  // Scroll reveal animation
+  const sections = document.querySelectorAll('section');
+  const reveal = () => {
+    sections.forEach(sec => {
+      const top = sec.getBoundingClientRect().top;
+      if (top < window.innerHeight - 100) {
+        sec.style.opacity = 1;
+        sec.style.transform = 'translateY(0)';
+      }
+    });
+  };
+
+  sections.forEach(sec => {
+    sec.style.opacity = 0;
+    sec.style.transform = 'translateY(40px)';
+    sec.style.transition = 'all 0.8s ease';
+  });
+
+  window.addEventListener('scroll', reveal);
+  reveal();
+</script>
 </body>
 </html>
